@@ -70,7 +70,8 @@
 ## Описание состава в формате UML (Component) 
 ### Диаграмма UML Component:
 
-![image](https://user-images.githubusercontent.com/91416487/207302463-0e5706d3-b806-45a4-989e-dc3b97b98550.png)
+![image](https://user-images.githubusercontent.com/91416487/207304171-03589886-ade1-4b9c-bc08-ca442764f226.png)
+
 
 ## Расчеты
 ### Определение числовых показателей для поставленной цели моделирования:
