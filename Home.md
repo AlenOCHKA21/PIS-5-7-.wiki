@@ -52,7 +52,7 @@
 * Продолжительность прецедента: 10-30 минут.
 
 ### Диаграмма UML Use Case:
-![image](https://user-images.githubusercontent.com/91416487/207541150-349f1f5a-27bb-4668-a934-46ca154b066f.png)
+![image](https://user-images.githubusercontent.com/91416487/207555285-fb4736af-4522-45bc-be02-df72f26ddaf8.png)
 
 
 
